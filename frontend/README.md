@@ -1,16 +1,33 @@
-# React + Vite
+# 📋 Client Lead Management System (Mini-CRM)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, full-stack Client Lead Management Application built using the MERN stack architecture. This system allows businesses to capture customer interaction details through public web forms and organize pipeline workflows inside a central spreadsheet dashboard grid.
 
-Currently, two official plugins are available:
+## 🚀 System Features
+* **Lead Generation Intake:** Public client contact submission data form.
+* **Live Pipeline Kanban Sync:** Inline selective drop-down menus to modify pipeline workflows instantly.
+* **Cloud Database Storage:** Integrated live storage tracking cluster using MongoDB Atlas.
+* **Record Cleaning Actions:** One-click permanent data row record removal controls.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 💻 Local Installation & Setup
 
-## React Compiler
+Follow these quick commands to run this application on your local machine:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. Run the Backend API Server
+```bash
+cd backend
+npm install
+node server.js
+```
 
-## Expanding the ESLint configuration
+### 2. Run the Frontend UI Panel
+Open a separate terminal window and execute:
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Built Using
+* **Frontend View:** React.js, Vite framework, Axios networking client
+* **Backend Layer:** Node.js, Express framework rest-handlers
+* **Database Cloud Engine:** Mongoose ODM, MongoDB Atlas Cloud Cluster
